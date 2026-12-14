@@ -867,7 +867,7 @@ function render(){
   } else { al.hidden=true; }
 
   setStatus(t.missing.length?'warn':'ok',t.missing.length?'部分同步':'已同步');
-  document.title='¥'+shortMoney(t.total)+' · 资产看板';
+  document.title='资产看板';
 }
 function setStatus(state,text){
   const s=$('status');
